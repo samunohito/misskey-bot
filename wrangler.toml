@@ -1,0 +1,8 @@
+name = "misskey-bot"
+main = "src/worker.ts"
+compatibility_date = "2024-10-10"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "misskey-bot"
+database_id = "00000000-0000-0000-0000-000000000000"
